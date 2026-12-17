@@ -161,6 +161,14 @@ export const projectService = {
     api.put(`/projects/${id}/assign-managers`, { managerIds }).then((r) => r.data),
 };
 
+export const intakeService = {
+  listSources: () => api.get('/intake/sources').then((r) => r.data),
+  createSource: (data) => api.post('/intake/sources', data).then((r) => r.data),
+  updateSource: (id, data) => api.patch(`/intake/sources/${id}`, data).then((r) => r.data),
+  rotateKey: (id) => api.post(`/intake/sources/${id}/rotate-key`).then((r) => r.data),
+  remove: (id) => api.delete(`/intake/sources/${id}`).then((r) => r.data),
+};
+
 export const expenseService = {
   list: (params) => api.get('/expenses', { params }).then((r) => r.data),
   getOne: (id) => api.get(`/expenses/${id}`).then((r) => r.data),

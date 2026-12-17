@@ -16,6 +16,7 @@ const NAV = [
   { to: '/reports', label: 'Reports', icon: '📈' },
   { to: '/assistant', label: 'AI Assistant', icon: '✨', roles: ['admin'] },
   { to: '/meta-webhook', label: 'Meta Ads', icon: '📡', roles: ['admin', 'manager'] },
+  { to: '/lead-intake', label: 'Website Intake', icon: '🌐', roles: ['admin'] },
   { to: '/sheet-sync-logs', label: 'Sheet Sync Log', icon: '📄', roles: ['admin', 'manager'] },
   { to: '/capi-events', label: 'CAPI Events', icon: '📡', roles: ['admin'] },
   { to: '/whatsapp-inbox', label: 'WhatsApp', icon: '💬' },

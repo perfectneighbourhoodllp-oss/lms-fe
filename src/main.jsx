@@ -23,6 +23,7 @@ import WhatsAppInbox from './pages/WhatsAppInbox';
 import AgentPerformance from './pages/AgentPerformance';
 import Reports from './pages/Reports';
 import Assistant from './pages/Assistant';
+import LeadIntake from './pages/LeadIntake';
 import './index.css';
 
 const queryClient = new QueryClient({
@@ -88,6 +89,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
               <Route path="agents" element={<AgentPerformance />} />
               <Route path="reports" element={<Reports />} />
               <Route path="assistant" element={<Assistant />} />
+              <Route path="lead-intake" element={<LeadIntake />} />
             </Route>
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
